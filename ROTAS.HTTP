@@ -1,0 +1,10 @@
+GET http://localhost:3020/
+
+###
+POST http://localhost3020/create-task
+Content-Type: application/json
+
+{
+    "description": "uma tarefa qualquer de teste",
+     "status": 0
+}
